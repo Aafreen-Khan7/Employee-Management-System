@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Angular build
+dist/
+
+# Visual Studio
+bin/
+obj/
+.vs/
+
+# Logs
+*.log
+
+# Environment files
+appsettings.Development.json
+
+# SQL
+*.mdf
+*.ldf
